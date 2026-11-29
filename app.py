@@ -27,8 +27,8 @@ pothole_model = YOLO(POTHOLE_MODEL_PATH)
 agent = RLAgent()
 
 notifier = TelegramNotifier(
-    bot_token="8541464745:AAEOegMT8BloGTQeJF4fM9UAxLtA1Au0NqE",   # <--- add your token
-    chat_id=1872508623,                  # <--- add your chat id
+    bot_token="",   # <--- add your token
+    chat_id=,                  # <--- add your chat id
     min_interval_sec=5
 )
 
